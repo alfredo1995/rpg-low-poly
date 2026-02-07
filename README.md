@@ -1,3 +1,6 @@
+<img width="626" height="348" alt="image" src="https://github.com/user-attachments/assets/2bb9a809-034e-42a3-98b9-27d3c2905c58" />
+
+
 # GameDeveloper Test for IdiomaPlus
 A simple RPG made for the tecnical test for IdiomaPlus's GameDeveloper position. 
 
